@@ -1,0 +1,179 @@
+/*reset default*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Colors*/
+
+:root{
+--White: hsl(0, 0%, 100%);
+--Stone-100: hsl(30, 54%, 90%);
+--Stone-150: hsl(30, 18%, 87%);
+--Stone-600: hsl(30, 10%, 34%);
+--Stone-900: hsl(24, 5%, 18%);
+--Brown-800: hsl(14, 45%, 36%);
+--Rose-800: hsl(332, 51%, 32%);
+--Rose-50: hsl(330, 100%, 98%);
+}
+
+/*fonts*/
+@font-face {
+    font-family: 'Outfit';
+    src: url('./assets/fonts/outfit/Outfit-VariableFont_wght.ttf');
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: 'YoungSerif';
+    src: url('./assets/fonts/young-serif/YoungSerif-Regular.ttf');
+    font-style: normal;
+    font-weight: 100 900;
+}
+
+html{
+    font-size: 16px;
+}
+
+body{
+    min-height: 100vh;
+    background-color: var(--Stone-100);
+    font-family: 'Outfit' , sans-serif;
+    font-weight:  400;
+}
+
+main{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+.cardContainer{
+    width: min(100%, 700px);
+    background-color: var(--White);
+    max-height: fit-content;
+}
+
+.cardContainer img{
+    display: block;
+    width: 100%;
+    height: 200px;
+}
+
+hr{
+    border: transparent;
+    border-bottom: 1px solid var(--Stone-150);
+}
+
+.cardDetails{
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cardDetails h1{
+    font-family: 'YoungSerif' , sans-serif;
+    font-size: 2.2rem;
+}
+
+.cardDetails p{
+    color: var(--Stone-900);
+}
+
+.preparationTime{
+    background-color: var(--Rose-50);
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.preparationTime h2{
+    color: var(--Rose-800);
+}
+
+ol , ul{
+    list-style-position: inside;
+    padding: 0 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+ol li , ul li{
+    color: var(--Stone-900);
+    line-height: 1.6;
+}
+
+/*change the color of the number of the list item*/
+ol li::marker{
+    color: var(--Rose-800);
+    font-weight: 600;
+}
+
+span{
+    font-weight: 600;
+    padding-left: 10px;
+}
+
+.recipeDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.recipeDetails h2{
+    color: var(--Brown-800);
+    font-family: 'YoungSerif' , sans-serif;
+    font-size: 2rem;
+}
+
+.recipeDetails li{
+    color: var(--Stone-600);
+}
+
+
+table{
+    margin-top: 5px;
+    border-collapse: collapse;
+}
+
+table th{
+    text-align: left;
+    color: var(--Rose-800);
+    font-weight: 700;
+    padding: 13px 0;
+}
+
+table td{
+    padding: 13px 0 13px 30px;
+    color: var(--Stone-600);
+}
+
+table tr{
+    border-bottom: 1px solid var(--Stone-150);
+}
+
+.lastTR{
+    border: transparent;
+}
+
+@media(min-width:700px){
+    .cardContainer{
+        border-radius: 15px;
+        margin: 80px auto;
+    }
+
+    .cardContainer img{
+        width: 90%;
+        margin: 30px auto 0 auto;
+        border-radius: 12px;
+        height: 250px;
+    }
+}
+
